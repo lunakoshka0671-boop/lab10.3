@@ -1,0 +1,17 @@
+4
+Kravets T.A
+CEO
+1990
+60000
+Vovchenko V.V
+manager
+2001
+45000
+Prots
+security guard
+2005
+25000
+Averov L.M
+office worker
+2010
+35000
